@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiveness</title>
+    <style>
+        body {
+            background-color: rgb(78, 77, 77);
+        }
+        .div {
+            width: 600px;
+            height: 600px;
+            background-color: rgb(247, 149, 30);
+        }
+
+
+        @media (min-width:481px) and (max-width:768px) {
+            .div {
+                width: 400px;
+                height: 400px;
+                background-color: rgb(248, 163, 5);
+            }
+        }
+
+        @media screen and (max-width:480px) {
+            .div {
+                width: 200px;
+                height: 200px;
+                background-color: rgb(252, 186, 65);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="div"></div>
+    <!-- Responsive values -->
+</body>
+</html>
